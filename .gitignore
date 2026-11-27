@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# ML & Artifacts
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+ml/datasets/*
+!ml/datasets/.gitkeep
+ml/experiments/*
+!ml/experiments/.gitkeep
+backend/ml/artifacts/
+backend/ml/datasets/
+backend/ml/experiments/
+mlruns/
+*.db
+*.sqlite3
